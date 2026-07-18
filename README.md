@@ -2,7 +2,7 @@
 
 # Hi, I’m Suresh Reddy 👋
 
-### Lead Full-Stack AI Engineer · Senior iOS Engineer · 0→1 Builder
+### Forward Deployed Engineer · AI Engineer · Senior iOS Engineer · 0→1 Builder
 
 I turn ambitious ideas into reliable, high-scale products—from the first system diagram to production releases used by millions.
 
