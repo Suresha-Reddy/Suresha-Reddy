@@ -1,5 +1,8 @@
 <div align="center">
+    
+<img src="./suresh-3d-profile.gif" width="100%" alt="Animated 3D profile banner for Suresh Reddy" />
 
+<br />
 # Hi, I’m Suresh Reddy 👋
 
 ### Forward Deployed Engineer · AI Engineer · Senior iOS Engineer · 0→1 Builder
