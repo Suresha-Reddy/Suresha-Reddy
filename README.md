@@ -1,6 +1,6 @@
 <div align="center">
     
-<img src="./working.gif" width="100%" alt="Animated 3D profile banner for Suresh Reddy" />
+<img src="./working.svg" width="100%" alt="Animated 3D profile banner for Suresh Reddy" />
 
 <br />
 # Hi, I’m Suresh Reddy 👋
